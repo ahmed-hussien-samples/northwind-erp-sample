@@ -1,0 +1,24 @@
+/* Calm motion standard (v1): reveal on scroll, soft hover/focus/press. Solid colours only. Respects reduced motion. */
+@media (prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .mo-pre{opacity:0;transform:translateY(14px)}
+ .mo-go{opacity:1;transform:none;transition:opacity .55s cubic-bezier(.22,.61,.36,1),transform .55s cubic-bezier(.22,.61,.36,1);transition-delay:var(--mo-d,0s)}
+ :where(a,button,[role=button],select,input,textarea,summary){transition-property:color,background-color,border-color,box-shadow,opacity;transition-duration:.2s;transition-timing-function:ease}
+ :where(button,[role=button],.btn,a[class*=btn],a[class*=button]):active{transform:scale(.97)}
+ :where(img){transition:opacity .35s ease}
+ :where(a:has(img)):hover :where(img){transform:scale(1.03)}
+ :where(a:has(img)) :where(img){transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+ :where(a:has(img)){overflow:hidden}
+ :where(header,nav):where([class*=sticky],[class*=fixed],.sticky,.fixed){transition:box-shadow .25s ease}
+ details[open]>:not(summary){animation:mo-rise .3s cubic-bezier(.22,.61,.36,1)}
+ @keyframes mo-rise{from{opacity:0;transform:translateY(8px)}}
+ [role=dialog],[data-state=open][role=menu],dialog[open]{animation:mo-rise .22s cubic-bezier(.22,.61,.36,1)}
+}
+:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media (max-width:760px){
+ html{-webkit-text-size-adjust:100%}
+ img,video,svg{max-width:100%}
+ :where(button,[role=button],select,summary,input:not([type=checkbox]):not([type=radio])):not([class*="size-"]):not([class*="h-6"]):not([class*="h-7"]):not([class*="h-8"]){min-height:40px}
+ :where(input,select,textarea){font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.mo-pre{opacity:1;transform:none}}
