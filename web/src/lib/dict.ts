@@ -1,5 +1,5 @@
 export const DICT: Record<"en" | "ar", Record<string, string>> = {
-en:{app:'Northwind ERP',banner:'SAMPLE / DEMO. Static demo with fictional data, saved only in this browser. Not a real company, nothing here is real.',signin:'Sign in',username:'Username',password:'Password',logout:'Sign out',demoAccounts:'Demo accounts (password: demo123)',
+en:{app:'Northwind ERP',banner:'SAMPLE / DEMO. Full-stack demo: fictional data in your own private workspace (API + Postgres). Not a real company, nothing here is real.',signin:'Sign in',username:'Username',password:'Password',logout:'Sign out',demoAccounts:'Demo accounts (password: demo123)',
 dashboard:'Dashboard',products:'Inventory',customers:'Customers',suppliers:'Suppliers',sales:'Sales',purchases:'Purchasing',invoices:'Invoices',employees:'Employees',leaves:'Leave',reports:'Reports',users:'Users & roles',
 add:'Add',save:'Save',cancel:'Cancel',delete:'Delete',close:'Close',edit:'Edit',search:'Search…',none:'Nothing here yet.',saved:'Saved',deleted:'Deleted',confirmDelete:'Delete this record?',
 sku:'SKU',name:'Name',category:'Category',unit:'Unit',price:'Price',cost:'Cost',stock:'Stock',reorder:'Reorder level',email:'Email',phone:'Phone',city:'City',credit_limit:'Credit limit',terms:'Payment terms',
@@ -16,7 +16,7 @@ salesVsPurchases:'Sales vs purchases, last 6 months',topProducts:'Top products b
 current:'Not yet due',d1_30:'1 to 30 days late',d31_60:'31 to 60 days late',d60plus:'Over 60 days late',salesLbl:'Sales',purchasesLbl:'Purchases',
 welcome:'Welcome',noAccess:'You do not have access to this page.',billTo:'Bill to',invoice:'Invoice',payments:'Payments',units:'units',language:'ع',theme:'Theme',menu:'Menu',remove:'Remove',
 },
-ar:{app:'نورث ويند ERP',banner:'نموذج / عرض تجريبي. نسخة ثابتة ببيانات وهمية تُحفظ في هذا المتصفح فقط. هذه ليست شركة حقيقية وكل ما هنا غير حقيقي.',signin:'تسجيل الدخول',username:'اسم المستخدم',password:'كلمة المرور',logout:'تسجيل الخروج',demoAccounts:'حسابات تجريبية (كلمة المرور: demo123)',
+ar:{app:'نورث ويند ERP',banner:'نموذج / عرض تجريبي. نسخة كاملة (واجهة + خادم + قاعدة بيانات) ببيانات وهمية في مساحة عمل خاصة بمتصفحك. هذه ليست شركة حقيقية وكل ما هنا غير حقيقي.',signin:'تسجيل الدخول',username:'اسم المستخدم',password:'كلمة المرور',logout:'تسجيل الخروج',demoAccounts:'حسابات تجريبية (كلمة المرور: demo123)',
 dashboard:'لوحة التحكم',products:'المخزون',customers:'العملاء',suppliers:'الموردون',sales:'المبيعات',purchases:'المشتريات',invoices:'الفواتير',employees:'الموظفون',leaves:'الإجازات',reports:'التقارير',users:'المستخدمون والأدوار',
 add:'إضافة',save:'حفظ',cancel:'إلغاء',delete:'حذف',close:'إغلاق',edit:'تعديل',search:'بحث…',none:'لا يوجد شيء بعد.',saved:'تم الحفظ',deleted:'تم الحذف',confirmDelete:'حذف هذا السجل؟',
 sku:'رمز الصنف',name:'الاسم',category:'الفئة',unit:'الوحدة',price:'السعر',cost:'التكلفة',stock:'المخزون',reorder:'حد إعادة الطلب',email:'البريد الإلكتروني',phone:'الهاتف',city:'المدينة',credit_limit:'حد الائتمان',terms:'شروط الدفع',

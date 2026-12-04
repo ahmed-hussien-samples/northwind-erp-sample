@@ -5,7 +5,7 @@ import path from 'node:path';
 
 // Static demo build for GitHub Pages, served from /northwind-erp-sample/
 export default defineConfig({
-  base: '/northwind-erp-sample/',
+  base: process.env.VITE_BASE ?? '/',
   plugins: [react(), tailwindcss()],
   resolve: { alias: { '@': path.resolve(__dirname, 'src') } },
   build: { outDir: 'dist', emptyOutDir: true },
